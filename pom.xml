@@ -50,7 +50,7 @@
     <dependency>
       <groupId>io.kestros.commons</groupId>
       <artifactId>kestros-structured-sling-models</artifactId>
-      <version>[0.2.5,0.2.99]</version>
+      <version>0.2.7-SNAPSHOT</version>
     </dependency>
   </dependencies>
 
