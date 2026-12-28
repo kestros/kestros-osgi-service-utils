@@ -13,6 +13,8 @@ Foundational and utility logic for building OSGI Services on Kestros/Sling insta
 - [Utilities](#utilities)
     * [OSGI Service Utils](#osgi-service-utils)
     * [Resource Creation Utils](#resource-creation-utils)
+- [Servlet Filters](#servlet-filters)
+    * [Null Origin Preprocessor](#null-origin-preprocessor)
 
 ## Baseline Services
 
@@ -282,3 +284,11 @@ Services
 ### Resource Creation Utils
 
 `ResourceCreationUtils` provides utility methods for creating general Resources, text file Resources, etc.
+
+## Servlet Filters
+
+### Null Origin Preprocessor
+
+Refuses a request that changes something when the browser hides which page sent it (`Origin: null`
+and no `Referer`). The Sling Referrer Filter accepts those up to 1.3.0. It lives in this bundle
+because every Kestros tier carries it, with or without site administration.
